@@ -1,0 +1,358 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nova AI - Your Smart Assistant</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, sans-serif;
+        }
+
+        body {
+            background: #f8faff;
+            color: #172554;
+        }
+
+        nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 22px 9%;
+            background: white;
+        }
+
+        .logo {
+            font-size: 25px;
+            font-weight: bold;
+            color: #2563eb;
+        }
+
+        nav a {
+            text-decoration: none;
+            color: #475569;
+            margin-left: 25px;
+        }
+
+        .hero {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 40px;
+            padding: 100px 9%;
+            min-height: 550px;
+        }
+
+        .hero-content {
+            max-width: 520px;
+        }
+
+        .tag {
+            display: inline-block;
+            background: #dbeafe;
+            color: #2563eb;
+            padding: 9px 16px;
+            border-radius: 30px;
+            margin-bottom: 25px;
+        }
+
+        h1 {
+            font-size: clamp(38px, 5vw, 58px);
+            line-height: 1.15;
+            margin-bottom: 22px;
+        }
+
+        h1 span {
+            color: #3b82f6;
+        }
+
+        .hero p {
+            color: #64748b;
+            line-height: 1.8;
+            margin-bottom: 30px;
+        }
+
+        .btn {
+            display: inline-block;
+            padding: 15px 28px;
+            background: #2563eb;
+            color: white;
+            border: none;
+            border-radius: 10px;
+            text-decoration: none;
+            cursor: pointer;
+            font-size: 15px;
+        }
+
+        .chat-box {
+            width: 380px;
+            background: white;
+            border-radius: 20px;
+            padding: 25px;
+            box-shadow: 0 15px 50px #1e40af18;
+        }
+
+        .chat-header {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            padding-bottom: 20px;
+            border-bottom: 1px solid #e2e8f0;
+        }
+
+        .avatar {
+            background: #dbeafe;
+            padding: 12px;
+            border-radius: 12px;
+            font-size: 22px;
+        }
+
+        .message {
+            background: #eff6ff;
+            padding: 15px;
+            border-radius: 12px;
+            margin-top: 20px;
+            color: #475569;
+            line-height: 1.6;
+            font-size: 14px;
+        }
+
+        .user-message {
+            background: #2563eb;
+            color: white;
+            margin-left: 35px;
+        }
+
+        .chat-input {
+            display: flex;
+            gap: 8px;
+            margin-top: 20px;
+        }
+
+        .chat-input input {
+            width: 100%;
+            padding: 12px;
+            border: 1px solid #cbd5e1;
+            border-radius: 8px;
+            outline: none;
+            min-width: 0;
+        }
+
+        .chat-input button {
+            background: #2563eb;
+            color: white;
+            border: none;
+            padding: 12px;
+            border-radius: 8px;
+            cursor: pointer;
+        }
+
+        .features {
+            padding: 70px 9%;
+            text-align: center;
+            background: white;
+        }
+
+        .features h2 {
+            font-size: 32px;
+            margin-bottom: 15px;
+        }
+
+        .feature-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 25px;
+            margin-top: 45px;
+        }
+
+        .feature-card {
+            padding: 30px;
+            background: #f8faff;
+            border: 1px solid #e2e8f0;
+            border-radius: 15px;
+        }
+
+        .feature-card h3 {
+            margin: 15px 0;
+        }
+
+        .feature-card p {
+            color: #64748b;
+            line-height: 1.6;
+        }
+
+        footer {
+            padding: 30px;
+            text-align: center;
+            color: #64748b;
+            background: #f8faff;
+        }
+
+        @media (max-width: 768px) {
+            nav {
+                padding: 20px 5%;
+            }
+
+            nav .links {
+                display: none;
+            }
+
+            .hero {
+                flex-direction: column;
+                padding: 65px 6%;
+            }
+
+            .chat-box {
+                width: 100%;
+            }
+
+            .feature-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <nav>
+        <div class="logo">✦ Nova AI</div>
+
+        <div class="links">
+            <a href="#home">Home</a>
+            <a href="#features">Features</a>
+            <a href="#contact">Contact</a>
+        </div>
+    </nav>
+
+    <section class="hero" id="home">
+
+        <div class="hero-content">
+            <div class="tag">✦ The Future of AI</div>
+
+            <h1>
+                Your Smartest
+                <span>AI Assistant</span>
+                Starts Here.
+            </h1>
+
+            <p>
+                Meet Nova AI, your intelligent digital assistant.
+                Get answers, explore ideas, and boost your
+                productivity with the power of artificial intelligence.
+            </p>
+
+            <a href="#features" class="btn">
+                Explore Features →
+            </a>
+        </div>
+
+        <div class="chat-box">
+
+            <div class="chat-header">
+                <div class="avatar">🤖</div>
+                <div>
+                    <strong>Nova AI Assistant</strong>
+                    <p style="color:#16a34a;font-size:12px;margin-top:5px">
+                        ● Online Demo
+                    </p>
+                </div>
+            </div>
+
+            <div id="messages">
+                <div class="message">
+                    Hello! 👋 I'm Nova AI.
+                    How can I help you today?
+                </div>
+            </div>
+
+            <div class="chat-input">
+                <input
+                    type="text"
+                    id="userInput"
+                    placeholder="Type something..."
+                >
+                <button onclick="sendMessage()">Send</button>
+            </div>
+
+        </div>
+
+    </section>
+
+    <section class="features" id="features">
+
+        <h2>Powerful Features</h2>
+        <p style="color:#64748b">
+            Everything you need to work smarter.
+        </p>
+
+        <div class="feature-grid">
+
+            <div class="feature-card">
+                <div style="font-size:35px">⚡</div>
+                <h3>Fast Response</h3>
+                <p>Get instant demo responses and enjoy a smooth experience.</p>
+            </div>
+
+            <div class="feature-card">
+                <div style="font-size:35px">🧠</div>
+                <h3>Smart Assistant</h3>
+                <p>Your digital companion for ideas and productivity.</p>
+            </div>
+
+            <div class="feature-card">
+                <div style="font-size:35px">🔒</div>
+                <h3>Simple & Secure</h3>
+                <p>A clean interface designed with simplicity in mind.</p>
+            </div>
+
+        </div>
+
+    </section>
+
+    <footer id="contact">
+        © 2026 Nova AI. Created for AWS S3 Static Website Practice.
+    </footer>
+
+    <script>
+        function sendMessage() {
+            const input = document.getElementById("userInput");
+            const messages = document.getElementById("messages");
+
+            const text = input.value.trim();
+
+            if (!text) return;
+
+            const userMessage = document.createElement("div");
+            userMessage.className = "message user-message";
+            userMessage.textContent = text;
+
+            messages.appendChild(userMessage);
+
+            input.value = "";
+
+            const reply = document.createElement("div");
+            reply.className = "message";
+            reply.textContent =
+                "Thanks for trying Nova AI! This is a demo chatbot.";
+
+            setTimeout(() => {
+                messages.appendChild(reply);
+            }, 500);
+        }
+
+        document.getElementById("userInput")
+            .addEventListener("keydown", function(event) {
+                if (event.key === "Enter") {
+                    sendMessage();
+                }
+            });
+    </script>
+
+</body>
+</html>
